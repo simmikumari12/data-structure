@@ -69,7 +69,6 @@ map.put(22, 'b')
 map.put(31, 'c')
 map[9] = 'd'
 map[15] = 'e'
-
 print(map.get(31))
 print(map[15])
 print(map.get(44))
